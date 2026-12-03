@@ -1,0 +1,2 @@
+# Guli
+Farangiz Fazliddin
